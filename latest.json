@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
-  "zxp": "11Labs to AE-2.2.0.zxp",
-  "update": "11Labs to AE-2.2.0-update.zip",
-  "updateUrl": "https://raw.githubusercontent.com/amitnvda/elevenlabs-releases/main/11Labs%20to%20AE-2.2.0-update.zip",
-  "releasedAt": "2026-12-29T12:24:50Z",
+  "version": "2.2.1",
+  "zxp": "11Labs to AE-2.2.1.zxp",
+  "update": "11Labs to AE-2.2.1-update.zip",
+  "updateUrl": "https://raw.githubusercontent.com/amitnvda/elevenlabs-releases/main/11Labs%20to%20AE-2.2.1-update.zip",
+  "releasedAt": "2026-12-29T13:21:52Z",
   "notes": ""
 }
